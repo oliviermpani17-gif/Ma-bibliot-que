@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Bibliothèque</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 pb-20">
+
+    <nav class="bg-indigo-700 text-white p-4 shadow-md sticky top-0 z-50">
+        <div class="flex justify-between items-center max-w-2xl mx-auto">
+            <h1 class="text-xl font-bold">📚 BiblioLibre</h1>
+            <button onclick="afficherPage('publier')" class="bg-white text-indigo-700 px-4 py-2 rounded-lg font-bold">Publier</button>
+        </div>
+    </nav>
+
+    <div id="page-accueil" class="max-w-2xl mx-auto p-4">
+        <h2 class="text-2xl font-bold mb-4">Livres de la communauté</h2>
+        <div id="liste-livres" class="space-y-4 text-center">
+            </div>
+    </div>
+
+    <div id="page-publier" class="hidden fixed inset-0 bg-white z-[100] p-6">
+        <div class="max-w-2xl mx-auto">
+            <button onclick="afficherPage('accueil')" class="text-indigo-600 font-bold mb-6">← Annuler</button>
+            <h2 class="text-2xl font-bold mb-4">Écrire un livre</h2>
+            <input type="text" id="titre" placeholder="Titre du livre" class="w-full border p-3 rounded-lg mb-4">
+            <input type="text" id="auteur" placeholder="Votre nom ou pseudo" class="w-full border p-3 rounded-lg mb-4">
+            <textarea id="contenu" placeholder="Écrivez votre histoire..." class="w-full border p-3 rounded-lg mb-4 h-64"></textarea>
+            <button onclick="publier()" class="w-full bg-indigo-600 text-white p-4 rounded-lg font-bold">Mettre en ligne</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
